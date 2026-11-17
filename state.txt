@@ -2,6 +2,34 @@ Ofertas Ale y Optativas | Económicas UNICEN
 Pasar al contenido principal
 Buscar por Nombre
 Buscar
+CO276
+El algoritmo: Quien decide por nosotros?
+Oferta ALE
+Plan de estudios
+50°
+Modalidad Ale
+Asistencia a congresos, jornadas, etc.
+Responsable(s)/Colaboradores
+Marcelo
+RÉBORI
+Descripción
+Los algoritmos ya deciden que vemos, que compramos y hasta que creemos. Desde las redes sociales hasta los sistemas de recomendación, la inteligencia artificial reconfigura silenciosamente nuestra cultura, en esta conferencia Joan Cwaik, desarma como funcionan estas desiciones invisibles, que impacto real tienen y que podemos hacer al respecto.
+Contador público
+Licenciatura en administración
+Licenciatura en economía empresarial
+Licenciatura en gestión tecnológica
+Requisitos para realizar la Actividad
+Alumnos de 1° a 5° ano de todas las carreras
+Fecha, Lugar y Horario
+Martes 24/11, 19hrs, auditorium de Fundación OSDE, Santamarina 451 3° piso
+Horas ALE (Plan 50°)
+2 horas ALE
+Cupo Mínimo
+1 alumno
+Cupo Máximo
+60 alumnos
+Inscripción
+Desde el 17/11 al 19/11
 AE30
 PROFIN - Programa de fortalecimiento institucional - Escuelita de Emprendedorismo UNICEN
 Oferta ALE
@@ -347,6 +375,11 @@ Cupo Máximo
 75 alumnos
 Inscripción
 Desde el 27/10 al 29/10
+=====PAGINA=====
+Ofertas Ale y Optativas | Económicas UNICEN
+Pasar al contenido principal
+Buscar por Nombre
+Buscar
 CO271
 Entre la familia y los negocios...¿cómo funcionan las empresas familiares?
 Oferta ALE
@@ -375,11 +408,6 @@ Cupo Máximo
 30 alumnos
 Inscripción
 Desde el 27/10 al 28/10
-=====PAGINA=====
-Ofertas Ale y Optativas | Económicas UNICEN
-Pasar al contenido principal
-Buscar por Nombre
-Buscar
 CO270
 Del dato a la cartera: mercados en la práctica con un caso aplicado
 Oferta ALE
@@ -646,31 +674,3 @@ Cupo Máximo
 30 alumnos
 Inscripción
 Desde el 23/10 al 25/10
-CO261
-Ciberseguridad: Continuidad del negocio en riesgo.
-Oferta ALE
-Plan de estudios
-50°
-Modalidad Ale
-Asistencia a congresos, jornadas, etc.
-Responsable(s)/Colaboradores
-ELISSONDO LUCIA
-Descripción
-Las organizaciones y empresas están cada día más expuestas a los riesgos cibernéticos. La Ciberseguridad es un tema que abruma, todos suponen que están en peligro, pero nadie sabe bien cómo abordarlo. ¿Cómo pasar de un enfoque técnico-operativo a uno estratégico?. ¿Cómo transformar un dolor en una oportunidad? ¿Qué he aprendido en estos años de trabajo en el área? Principalmente que la Gobernanza es mucho más importante que cualquier antivirus.
-¨los alumnos que no realicen la actividad sin previa anulación de la inscripción serán pasibles de las sanciones establecidas en el reglamento ALE¨.
-Contador público
-Licenciatura en administración
-Licenciatura en economía empresarial
-Licenciatura en gestión tecnológica
-Requisitos para realizar la Actividad
-Ser alumnos de alguna de las 4 carreras de la facultad
-Fecha, Lugar y Horario
-Lunes 26, aula 6 de la FCE de 17 a 19 hrs.
-Horas ALE (Plan 50°)
-2 horas ALE
-Cupo Mínimo
-1 alumno
-Cupo Máximo
-30 alumnos
-Inscripción
-Desde 23/10 al 25/10
